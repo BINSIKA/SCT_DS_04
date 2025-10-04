@@ -11,5 +11,6 @@ Includes an interactive hotspot map (Folium + Geopy) and 7 visualizations (Matpl
 - Correlation heatmap  
 
 🛠️ Tech
+
 Python, Pandas, Seaborn, Matplotlib, Folium, Geopy  
 
